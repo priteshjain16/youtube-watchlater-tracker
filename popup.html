@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>YouTube WatchLater</title>
+
+  <link rel="stylesheet" href="popup.css">
+
+</head>
+
+<body>
+
+  <div class="app">
+
+    <header class="header">
+
+      <div class="brand">
+
+        <div class="brand-icon">▶</div>
+
+        <div>
+          <h1>WatchLater</h1>
+          <p>Your personal video library</p>
+        </div>
+
+      </div>
+
+      <div class="header-status">
+        <span class="status-dot"></span>
+        Auto saving
+      </div>
+
+    </header>
+
+    <section class="stats">
+
+      <div class="stat-card">
+
+        <span class="stat-label">Saved videos</span>
+        <h2 id="totalVideos">0</h2>
+
+      </div>
+
+      <div class="stat-card">
+
+        <span class="stat-label">Completed</span>
+        <h2 id="completedVideos">0</h2>
+
+      </div>
+
+    </section>
+
+    <section class="main-content">
+
+      <div class="section-heading">
+
+        <div>
+          <h2>My Library</h2>
+          <p>Pick up where you left off.</p>
+        </div>
+
+      </div>
+
+      <div class="search-box">
+
+        <span>⌕</span>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search your videos..."
+        >
+
+      </div>
+
+      <div class="video-list" id="videoList"></div>
+
+    </section>
+
+    <footer class="footer">
+
+      <span>Made for your learning journey</span>
+
+      <span>Version 1.0</span>
+
+    </footer>
+
+  </div>
+
+  <script src="popup.js"></script>
+
+</body>
+
+</html>
